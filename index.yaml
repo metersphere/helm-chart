@@ -1110,6 +1110,27 @@ entries:
   metersphere3:
   - apiVersion: v2
     appVersion: 3.6.7-lts
+    created: "2026-12-04T08:25:03.302338182Z"
+    dependencies:
+    - condition: kafka.enabled
+      name: kafka
+      repository: https://charts.bitnami.com/bitnami
+      version: 26.0.0
+    description: A Helm chart to deploy MeterSphere
+    digest: 04671e78bc12cecf4f1282841da8f6405104b8d0b3863b91307f4a5a6f8250f3
+    home: https://metersphere.io
+    icon: https://metersphere.io/images/logo/favicon.ico
+    maintainers:
+    - email: metersphere@fit2cloud.com
+      name: metersphere
+    name: metersphere3
+    sources:
+    - https://github.com/metersphere/
+    urls:
+    - https://github.com/metersphere/helm-chart/releases/download/metersphere3-3.6.8/metersphere3-3.6.8.tgz
+    version: 3.6.8
+  - apiVersion: v2
+    appVersion: 3.6.7-lts
     created: "2026-01-04T05:53:42.389490652Z"
     dependencies:
     - condition: kafka.enabled
