@@ -106,6 +106,8 @@ redis:
     size: 10Gi
 kafka:
   enabled: true
+  image:
+    repository: bitnamilegacy/kafka
   fullnameOverride: kafka
   host: kafka
   port: 9092
@@ -161,6 +163,8 @@ kafka:
         useHostIPs: true
     autoDiscovery:
       enabled: true
+      image:
+        repository: bitnamilegacy/kubectl
   serviceAccount:
     create: true
   rbac:
